@@ -12,12 +12,7 @@ env/
 .env
 .env.local
 
-# Data & model artifacts (keep directory READMEs/.gitkeep)
-data/raw/*
-!data/raw/.gitkeep
-data/processed/*
-!data/processed/.gitkeep
-!data/processed/README.md
+# Model artifacts (keep directory READMEs/.gitkeep)
 machine_learning/models/*
 !machine_learning/models/.gitkeep
 
